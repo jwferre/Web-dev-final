@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lover of Cinema</title>
+    <link rel="stylesheet" href="scratch.css">
+</head>
+<body id="top">
+
+    <!-- Div 1: Navigation Header -->
+    <div class="nav-bar">
+        <span class="site-title">Lover of Cinema</span>
+        <div class="nav-links">
+            <a href="index.html">Who am I?</a>
+            <a href="app.html">Pick Tonights Movie</a>
+            <a href="#box-office-data">Jump to Box Office Data</a>
+        </div>
+    </div>
+
+    <!-- Div 2: Hero Banner & Image -->
+    <div class="content-card">
+        <h1>Why Great Movies Stick With Us</h1>
+        <p>From practical camera tricks to unforgettable scores, cinema blends storytelling, sound design, and visual pacing into a shared experience.</p>
+        
+        <!-- Replace src with a local image file in your project folder (e.g., images/theater.jpg) -->
+        <img src="images/spiderverse.png" alt="Spider-Man Into the Spider-Verse Artwork" class="featured-img">
+    </div>
+
+    <!-- Div 3: Nested Lists (Unordered inside Ordered) -->
+    <div class="content-card">
+        <h2>My Favorite Film Genres &amp; Standout Picks</h2>
+        <ol class="genre-list">
+            <li>
+                <strong>Beautiful &amp; Groundbreaking</strong>
+                <ul>
+                    <li><em>La La Land</em> &mdash; Incredible music and storytelling</li>
+                    <li><em>Once Upon A Time: In Hollywood</em> &mdash; Different, bold, new</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Mystery &amp; Thrillers</strong>
+                <ul>
+                    <li><em>Shutter Island</em> &mdash; Plot twists that keep you thinking for days</li>
+                    <li><em>Prisoners</em> &mdash; Tense cinematography and character drama</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Fantasy &amp; Action</strong>
+                <ul>
+                    <li><em>Lord of the Rings: Return of the King</em> &mdash; Beautiful Cinematography and Action Sequences</li>
+                    <li><em>Spider-Man: Into the Spider-Verse</em> &mdash; Groundbreaking animation style</li>
+                </ul>
+            </li>
+        </ol>
+    </div>
+
+    <!-- Div 4: Embedded YouTube Video -->
+    <div class="content-card">
+        <h2>The Power of Cinema &amp; The Feelings it Gives Us</h2>
+        <p>Lines That Mean Just As Much To Us As They Do To The Characters:</p>
+        <div class="media-wrapper">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/2jC-rRPKZ3U?si=HOc5zGTRJsywQ6ig" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- Div 5: Live Interactive Tableau Embed + On-Page Anchor Target -->
+    <div class="content-card" id="box-office-data">
+        <h2>Interactive Movie &amp; Box Office Data</h2>
+        <p>Explore how runtime, genre, and release trends impact box office performance:</p>
+        
+        <div class="tableau-wrapper">
+            <div class='tableauPlaceholder' id='viz1797011384906' style='position: relative'><noscript><a href='#'><img alt='IMDb Movies ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;IM&#47;IMDBTopMovies_17101706981570&#47;IMDbMovies&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='IMDBTopMovies_17101706981570&#47;IMDbMovies' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;IM&#47;IMDBTopMovies_17101706981570&#47;IMDbMovies&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1797011384906');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='1900px';vizElement.style.height='5527px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+        </div>
+
+        <p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
+    </div>
+
+</body>
+</html>
